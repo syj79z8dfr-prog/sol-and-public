@@ -1,19 +1,9 @@
 {
   "market": "SOL-AUD",
   "source": "BTC Markets",
-  "updated_at_utc": "2026-12-19T15:07:04.653875+00:00",
+  "updated_at_utc": "2026-12-19T19:12:20.107606+00:00",
   "record_count": 10,
   "records": [
-    {
-      "time_melbourne": "2026-12-18T02:55:35+11:00",
-      "price_aud": 89.73,
-      "volume_ratio": 0.068,
-      "resistance_aud": 89.0,
-      "support_aud": 83.28,
-      "breakout": false,
-      "near_breakout": true,
-      "signal": false
-    },
     {
       "time_melbourne": "2026-12-18T07:11:58+11:00",
       "price_aud": 89.67,
@@ -100,6 +90,16 @@
       "volume_ratio": 2.9095,
       "resistance_aud": 93.49,
       "support_aud": 86.64,
+      "breakout": false,
+      "near_breakout": true,
+      "signal": false
+    },
+    {
+      "time_melbourne": "2026-12-20T06:12:17+11:00",
+      "price_aud": 92.22,
+      "volume_ratio": 3.6571,
+      "resistance_aud": 93.76,
+      "support_aud": 88.73,
       "breakout": false,
       "near_breakout": true,
       "signal": false
